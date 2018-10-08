@@ -1,4 +1,4 @@
-#Welcome to the Karoo-App-Sideloading wiki!
+# Welcome to the Karoo-App-Sideloading wiki!
 
 This project contains a set of scripts that I created that can be used to both backup and restore sideloaded applications on the Hammerhead Karoo bike computer.  When done this way, the installation and setup of the Karoo after getting a new Karoo or a hard reset or a factory reset (setting menu) is far faster.  And, in the case of apps whose datafiles you also backup should retain many of the preferences, maps and other data.  Setting up a new or reset Karoo with side loaded apps will take just a few minutes and be much easier.  For example, I am able to download the Osmand maps for three states plus the hillside, contours and world map files in well less than 5 minutes total.
 
