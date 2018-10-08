@@ -3,6 +3,23 @@ Sun Jul 01, 2018 3:07 pm
 
 I’m an engineer, but I’m not an Android expert or even an Android novice. So I worked through this all with a friend on facebook to get mine working. I documented how that all works below and it may be useful to others. There are no guarantees of accuracy, security or that it even works. By following what I did, it's your risk and there are no guarantees.. I'll keep at this and update it as I learn more. 
 
+
+***
+
+## Note before you start
+
+There are typically two problems that people run into when they attempt this.  Both are simple but are not obvious.
+
+### 1. You need the right cable.
+Micro usb cables come in two different flavors - (a) charge AND sync cables, and (b) charge only cables.  You MUST have a charge and sync cable.  Typically these come with phones, cameras or any other device where you have to move data back and forth from the device to your computer.  If nothing else, you can order one for very cheap on Amazon.  THIS IS THE ONLY TYPE OF CABLE THAT WORKS for obvious reasons.  The "charge only" cable lacks the data connections in it to transfer data.  If you use this, your computer won't even know the Karoo is attached.
+
+### 2. In the mac terminal you type "adb" and get an error.  
+This is because Unix is very particular about it's directories.  If you have used unix before and have not had such issues, it's because someone set up the PATH variable to take care of that for you.  It's not a big deal, instead of typing "adb" type "./adb" from the platform-tools directory.  The "./" the precedes the "adb" command basically means "the file found in this directory. 
+
+
+***
+
+
 All my mobile devices come from the Apple ecosystem so I have limited to no experience with Android from a user perspective. I wanted navigation that works well on the Karoo for an upcoming tour we’re doing that will require good mapping and the ability to manage it entirely from mobile devices. I wanted to use the Karoo since it’s just a better display. To do that, here is what I did:
 
 * Download the Android debug bridge (adb hereafter) for the mac here: https://developer.android.com/studio/re ... form-tools and install it on your system.
