@@ -21,6 +21,7 @@ The next directory created in the ./Karoo directory is for the application data.
 
 When you load ES File Explored on your Karoo via the Amazon app store, in the upper left hand corner you will find a menu to select various functions.  If you select "Home", you will find a folder called "APP".  You can open this folder and it will show you an icon for each apk you have installed on your Karoo.  If you hold your finger down on this icon, it will show as selected.  Notable - a "select all" pops up along the top bar.  You can touch this to select all of your apks.   This backs up the apk in a folder that the backup script accesses and moves to your mac.  This is how the apps folder under the Karoo directory in platform-tools gets all your apks and backs them up.  You can then choose "backup" from the menu bar along the bottom.
 
+
 From this point, you can then go to the Backup script and it will backup all of the app's and Osmand and Komoots data.
 
 That's it.  Pretty simple.
