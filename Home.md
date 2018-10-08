@@ -19,4 +19,4 @@ Right now, there are two shell scripts one each to [backup](https://github.com/J
 Here is where you will find stuff.  
 
 1. [Start by reading this section](https://github.com/JohnJ80/Karoo-App-Sideloading/wiki/Directions-for-sideloading-apps-on-a-Hammerhead-Karoo) on how to make your Karoo more usable by side loading apps.  This will also give you links to downloading the Android developers tools you will need for this.
-1. Next, here is a discussion for how everything is set up. 
+1. Next, here is a discussion for [how everything is set up](https://github.com/JohnJ80/Karoo-App-Sideloading/wiki/Basic-Structure-and-requirements). 
