@@ -25,3 +25,5 @@ When you load ES File Explored on your Karoo via the Amazon app store, in the up
 From this point, you can then go to the Backup script and it will backup all of the app's and Osmand and Komoots data.
 
 That's it.  Pretty simple.
+
+**One caveat - in order for this simple script to work, all the file names in the ./Karoo/apps directory must be edited so that they do not have any spaces in them.  Eventually, I'll correct this in the script, but I haven't yet.  Therefore, any apps that have spaces in them will cause adb to not properly identify the file name and it won't have anything to download.  Do note that editing the names has absolutely no impact on the Android side.  It doesn't care what the file name is of the file, it just cares what's in it.**
