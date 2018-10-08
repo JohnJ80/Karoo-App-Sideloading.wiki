@@ -31,27 +31,35 @@ All my mobile devices come from the Apple ecosystem so I have limited to no expe
 * Once in Developer Mode, in Settings, scroll down to the "Developer Options" choice and tap it. Once in that choice, make sure that the "Developer Options" switch at the very top is "on.".
 * Scroll down to "USB Debugging" option and turn that switch on. This enables your mac (or your PC for that matter) to talk to the Karoo over the USB cable.
 * Once you are in developer mode and have completed these steps, go back to your Mac.
-* On your Mac, invoke the adb in the terminal by typing “./adb devices” (yellow arrow). This will ask for the android devices attached to your computer. See: https://www.dropbox.com/s/a3ozdi78in5w4 ... 1.jpg?dl=0
-￼
+* On your Mac, invoke the adb in the terminal by typing “./adb devices” (yellow arrow). This will ask for the android devices attached to your computer. See:
+￼![adb devices](https://github.com/JohnJ80/Karoo-App-Sideloading/blob/master/adb_devices.jpg)
 The red arrow shows that the Karoo is attached to your Mac where the string in front of the word “device” is the identifier for your Karoo.
 * Download APKpure which is a source for Android app store software from https://apkpure.com.
 * Install APKpure onto your Karoo by locating the apkpure package which you just downloaded onto your Karoo. To do this you type “./adb install <filename of apkpure package>. It should look something like this (https://www.dropbox.com/s/df4pkh46oz0d1 ... 2.jpg?dl=0): 
-￼
+
+￼![adb install](https://github.com/JohnJ80/Karoo-App-Sideloading/blob/master/image2.jpg)
+
 * The first line is the line that you just typed in. Hint: In order to get the file name into the Terminal command, locate the file in the finder and just drag the file onto the command line. The MACOS will automatically put in the filename for you and the file will remain on your system where it was before. That makes it a lot easier to avoid having to navigate all the unix file naming conventions especially if you have spaces or characters in the filename path.
 * the second line is the adb transferring the file to your Karoo.
 * the third line is the name of the file and where it is located on your Karoo in the Android file system.
 * The third line with the word “Success” means that you successfully transferred it to the Karoo.
-* Repeat the process for the Novalauncher. You can download the Novalauncher here: http://novalauncher.com. There is a link that says “Direct Download APK”. Use that. See image attached below at the red arrow (https://www.dropbox.com/s/cq3hpow3583l3 ... 3.jpg?dl=0).
+* Repeat the process for the Novalauncher. You can download the Novalauncher here: http://novalauncher.com. There is a link that says “Direct Download APK”. Use that. 
 ￼
 Once you have apkpure NovaLauncher loaded on your Karoo, go ahead and reboot. As the Karoo reboots, it should give you the option to select the launcher. You should have the option to run the launcher always or just once. Until you get it all set up the way you want, probably just select “Just once” but select “Nova Launcher”. Just plain “Launcher” is the Hammerhead launcher that gives you the familiar Karoo startup screen.
 * Use the Nova Launcher to create a widget for the Hammerhead Launcher. To do this, go to the Nova Launcher screen, find a blank spot and press. Select “Widgets” at the bottom. Like this (https://www.dropbox.com/s/48zazc13b3rks ... 4.jpg?dl=0) and (https://www.dropbox.com/s/bmdzq93fwq5mh ... 5.jpg?dl=0):
+![Image 6](https://github.com/JohnJ80/Karoo-App-Sideloading/blob/master/Android%20Karoo%20images/image6.jpg)
+
 * This will give you a menu. Select the Novalauncher icon with “Activities” underneath. This will bring up a list of possible widgets. Scroll down until you find the Hammerhead logo with “Launcher” next to it (https://www.dropbox.com/s/3coj0a3e20evq ... 6.jpg?dl=0). 
+
+![launcher](https://github.com/JohnJ80/Karoo-App-Sideloading/blob/master/Android%20Karoo%20images/image7.jpg)
 ￼
 Your screen will now look like this (https://www.dropbox.com/s/oluka6eph4pxt ... 7.jpg?dl=0):
+
+![screen with launcher icon](https://github.com/JohnJ80/Karoo-App-Sideloading/blob/master/Android%20Karoo%20images/image8.jpg)
 ￼
-To run the Karoo software, select the Hammerhead logo from your home screen that will look like this (https://www.dropbox.com/s/vpvqv9y9ike19 ... 8.jpg?dl=0): 
-￼
-From NovaLauncher, run APKpure app. In there, search for “Switchr” - an app switcher. You can read about this separately, but it gives you a great way to quickly switch between apps you may want to use on your Karoo.
+To run the Karoo software, select the Hammerhead logo from your home screen.
+
+From NovaLauncher, run APKpure app. In there, search for [Switchr - an gesture based app switcher](https://www.techrepublic.com/article/switchr-android-task-switching-made-easy/). You can read about this separately, but it gives you a great way to quickly switch between apps you may want to use on your Karoo.
 ￼
 I also loaded the Amazon app store on my Karoo to get access to some paid apps. From this, I paid for Osmand+ which is the unlimited map and overlay download of Osmand as well as RadarScope (see below). Google for Amazon app store and install it the same way you did APKpure. 
 
