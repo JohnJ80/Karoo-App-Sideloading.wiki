@@ -1,4 +1,5 @@
 # Basic Structure of Data on the Karoo
+**_Before you use this script, make sure and read this entire page through.  There are important caveats at the bottom._**
 
 The data for side loaded apps is stored in the internal storage of the Karoo at /sdcard/Android.
 
@@ -26,4 +27,5 @@ From this point, you can then go to the Backup script and it will backup all of 
 
 That's it.  Pretty simple.
 
-**One caveat - in order for this simple script to work, all the file names in the ./Karoo/apps directory must be edited so that they do not have any spaces in them.  Eventually, I'll correct this in the script, but I haven't yet.  Therefore, any apps that have spaces in them will cause adb to not properly identify the file name and it won't have anything to download.  Do note that editing the names has absolutely no impact on the Android side.  It doesn't care what the file name is of the file, it just cares what's in it.**
+## Important Caveats
+In order for this simple script to work, all the file names in the ./Karoo/apps directory must be edited so that they do not have any spaces in them.  Eventually, I'll correct this in the script, but I haven't yet.  Therefore, any apps that have spaces in them will cause adb to not properly identify the file name and it won't have anything to download.  Do note that editing the names has absolutely no impact on the Android side.  It doesn't care what the file name is of the file, it just cares what's in it.**
