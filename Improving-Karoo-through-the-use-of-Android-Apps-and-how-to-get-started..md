@@ -31,7 +31,7 @@ All my mobile devices come from the Apple ecosystem so I have limited to no expe
 * Once in Developer Mode, in Settings, scroll down to the "Developer Options" choice and tap it. Once in that choice, make sure that the "Developer Options" switch at the very top is "on.".
 * Scroll down to "USB Debugging" option and turn that switch on. This enables your mac (or your PC for that matter) to talk to the Karoo over the USB cable.
 * Once you are in developer mode and have completed these steps, go back to your Mac.
-* On your Mac, invoke the adb in the terminal by typing “./adb devices” (yellow arrow). This will ask for the android devices attached to your computer. ![adb devices](https://www.dropbox.com/s/a3ozdi78in5w493/Image1.jpg?dl=0)See: https://www.dropbox.com/s/a3ozdi78in5w4 ... 1.jpg?dl=0
+* On your Mac, invoke the adb in the terminal by typing “./adb devices” (yellow arrow). This will ask for the android devices attached to your computer. See: https://www.dropbox.com/s/a3ozdi78in5w4 ... 1.jpg?dl=0
 ￼
 The red arrow shows that the Karoo is attached to your Mac where the string in front of the word “device” is the identifier for your Karoo.
 * Download APKpure which is a source for Android app store software from https://apkpure.com.
