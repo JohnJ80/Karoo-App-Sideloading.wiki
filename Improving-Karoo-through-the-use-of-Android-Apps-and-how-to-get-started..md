@@ -37,6 +37,7 @@ Both of the app stores that you load (APKpure and Amazon) allow you to install u
 
 Most of the side loaded apps will need to have the permissions setup (storage, location etc...).  You do that by going into the Nova Launcher and long pressing on the app icon.  You will be given a contextual menu.  Select "app info" and grant the permissions.  It's generally best and most efficient to do this right after installation and before running the app.
 
+## How to do it
 Here is what I did:
 
 * Download the Android debug bridge (adb hereafter) for the mac here: https://developer.android.com/studio/#downloads and install it on your system.
