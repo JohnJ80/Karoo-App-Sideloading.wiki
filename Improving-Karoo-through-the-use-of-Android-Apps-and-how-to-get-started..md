@@ -22,7 +22,7 @@ This is because Unix is very particular about it's directories.  If you have use
 ## How to do it.
 All my mobile devices come from the Apple ecosystem so I have limited to no experience with Android from a user perspective. I wanted navigation that works well on the Karoo for an upcoming tour we’re doing that will require good mapping and the ability to manage it entirely from mobile devices. I wanted to use the Karoo since it’s just a better display. To do that, here is what I did:
 
-* Download the Android debug bridge (adb hereafter) for the mac here: https://developer.android.com/studio/re ... form-tools and install it on your system.
+* Download the Android debug bridge (adb hereafter) for the mac here: https://developer.android.com/studio/#downloads and install it on your system.
 * On your Mac, open the Terminal application which is found in your utilities folder.
 * Go to the folder in which the adb was installed. For simplicity, just do everything here from folder. You can get more creative and set up shell environment variables for your particular system. But here, I’ll just refer to the app in this folder and any downloaded apps you have from your download folder.
 * Connect the Karoo to your computer with a USB cable that has full connections. Many USB cables are only useful for charging. If you cannot connect in later steps, make sure to try other cables. If that doesn’t work, then install the Google USB drivers from the link above in step #2.
