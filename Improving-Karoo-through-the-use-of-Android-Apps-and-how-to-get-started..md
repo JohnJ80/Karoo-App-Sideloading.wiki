@@ -19,8 +19,25 @@ This is because Unix is very particular about it's directories.  If you have use
 
 ***
 
-## How to do it.
-All my mobile devices come from the Apple ecosystem so I have limited to no experience with Android from a user perspective. I wanted navigation that works well on the Karoo for an upcoming tour we’re doing that will require good mapping and the ability to manage it entirely from mobile devices. I wanted to use the Karoo since it’s just a better display. To do that, here is what I did:
+## Overview
+All my mobile devices come from the Apple ecosystem so I have limited to no experience with Android from a user perspective. I wanted navigation that works well on the Karoo for an upcoming tour we’re doing that will require good mapping and the ability to manage it entirely from mobile devices. I wanted to use the Karoo since it’s just a better display. 
+
+The basic idea here is to do the following:
+1. Get the tools and set them up.  
+1. Get an app store, an app switcher, and a launcher downloaded and installed on the Karoo.
+1. Get Firefox (internet browser) installed on the Karoo so you can install the Amazon app store.
+1. Use the two app stores you will load to set up your switcher and download your apps.
+1. Get your apps set up on the Karoo properly.
+
+If you follow the directions below, this will get you set up with a way to launch your Karoo software to start and manage a ride, a fast app switcher to you can swipe to your side loaded apps quickly like riding and back to the Karoo data screens.  The launcher and app store to get the switcher app are available directly from the internet downloads.  I chose to install my navigation apps and others through the Amazon App store that I installed on my Karoo.   The Amazon app store is downloaded and installed via Firefox.  Firefox is downloaded and installed via the APKpure app store that is a direct download and installation via an internet download.  So you go and first get the APKpure app store and Nova Launcher via downloads, install them on your Karoo.  Then you use APKpure to download firefox to get the Amazon app store loaded (http://www.amazon.com/androidapp access via firefox).  When that is done, log into the Amazon app store and set the rest up.  Once you have that complete, I offer a set of scripts to back it all up and bulk reinstall it back on your Karoo elsewhere in this project.  At that point, it takes just a few minutes to set up a newly reset or brand new Karoo.
+
+When you add system updates of the Karoo software, they do not disturb your side loaded apps (or vice versa).  The Karoo software is nothing more than a collection of Android apps and their own launcher.  You are setting up your own launcher that can launch the Karoo launcher.  From there, the Karoo apps run in harmony with the android apps that you side load.  It's that simple.
+
+Both of the app stores that you load (APKpure and Amazon) allow you to install updates to your side loaded software.  Just go to each app store on your Karoo and select updates.  
+
+Most of the side loaded apps will need to have the permissions setup (storage, location etc...).  You do that by going into the Nova Launcher and long pressing on the app icon.  You will be given a contextual menu.  Select "app info" and grant the permissions.  It's generally best and most efficient to do this right after installation and before running the app.
+
+Here is what I did:
 
 * Download the Android debug bridge (adb hereafter) for the mac here: https://developer.android.com/studio/#downloads and install it on your system.
 * On your Mac, open the Terminal application which is found in your utilities folder.
