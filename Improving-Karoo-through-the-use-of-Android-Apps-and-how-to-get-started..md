@@ -107,3 +107,18 @@ You can pair headphones and bluetooth speakers to the Karoo by going to the Karo
 
 ### Bluetooth Audio 
 From system update 1.5.216.3 which was made available on 30 August 2018, Hammerhead has removed the Video app. This is where you paired your bluetooth devices in the past. In order to manage, pair and use your bluetooth audio devices you will need to side load one of the many Bluetooth Audio apps available for free on many of the Android app stores. I use the “Bluetooth Audio Widget free” that is available for free on the Amazon app store. When you start this app, you can pair devices, select the bluetooth audio profile to use for them, adjust the volume boost etc... It’s a big improvement over the video app for managing bluetooth and an overall improvement.  Using this widget, I have successfully pair my Apple AirPods, my Aftershokz Trek Titanium and other bluetooth headsets, bluetooth speakers and other audio accessories without drama or difficulty.  The widget exposes the standard bluetooth control panel in Android as well as providing an adjustable audio boost capability.
+
+## How to Actually load apps and restore them.
+
+You need to follow the process above to bootstrap yourself into a configuration once. Then go to the Amazon app store, load ES File Manager, back up your APK's to the app folder provided by ES File Manager.  Go to the settings in Nova Launcher and back them up.  Once done, download the two scripts included in this project and put them in ~/platform-tools on your Mac.  Change the permissions on both files by using the chmod command (+x is the switch). and then execute the backup script first. 
+
+This backup script will put all the apps you backed up with ES File Manager into folder at ./Karoo/apps.  It will - specifically - back up Osmand data and maps, your Komoot data and your Nova Launcher backup folder. 
+
+Should you ever have to reset your Karoo (you will) and need to reload all this stuff, use the install script run from the shell.  This will then install all the apps you have backed up and it will copy down all of the Osmand and Komoot data so that when you open them up (Komoot requires a log in), everything will be as it was.
+
+Before you open any apps, you will need to log into the app stores you downloaded and then go in using Nova Launcher and grant permissions to all of the apps including Nova Launcher.  Once that is done, run the apps as you see fit.  
+
+Before I wrote these scripts, it took about 45 minutes of painstaking work to re-load all my apps and then I had to babysit the Karoo while all the maps slo-o-o-o-owly downloaded over the internet directly into Osmand.  With this, and using the high speed USB 2.0 ports on my Mac, this whole set up was pretty much ready to go in about 15 minutes including logging into apps and granting permissions.  Best part is that for about 11 minutes of that process, I could go and do something else.
+
+
+ 
