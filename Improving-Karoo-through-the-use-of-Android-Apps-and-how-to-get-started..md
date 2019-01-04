@@ -1,7 +1,7 @@
 # Improving Karoo through the use of Android Apps
 Sun Jul 01, 2018 3:07 pm
 
-I’m an engineer, but I’m not an Android expert or even an Android novice. So I worked through this all with a friend on facebook to get mine working. I documented how that all works below and it may be useful to others. There are no guarantees of accuracy, security or that it even works. By following what I did, it's your risk and there are no guarantees.. I'll keep at this and update it as I learn more. 
+I’m an engineer, but I’m not an Android expert or even an Android novice. So I worked through this all with a friend on facebook (thank you to Ket Pang on the Karoo Facebook Users Group) to get mine working. I documented how that all works below and it may be useful to others. There are no guarantees of accuracy, security or that it even works. By following what I did, it's your risk and there are no guarantees.. I'll keep at this and update it as I learn more. 
 
 
 ***
@@ -93,7 +93,7 @@ Apps I have on my Karoo that make it a great cycling experience
 * [MyRadar](https://www.myradar.com): Another weather radar app but free.  This is the best while riding.  If you give it access to your location it will track your location and keep the radar map center on where you are.  If you have a sim card in your Karoo or connect it through your phone as a hotspot, this will give you live weather radar on your Karoo tied to your location.  Very handy for riding around precipitation.
 * Bluetooth Audio Widget Free - as of the 1.15.216.3 update on 30 August 2018, the Karoo video app was removed and with it the ability to pair and manage bluetooth headsets or speakers. Adding this app (or one similar) replaces that functionality and is an actual substantial improvement over the video app. This is available on the Amazon app store.  With this, it is possible to get audio turn by turn directions via Osmand or Komoot from your Karoo.
 * [ES File Manager](https://es-file-explorer.en.uptodown.com/android):  I use this back up my applications as packages into a folder for the backup scripts available in this project. 
-* [Zello](https://zello.com):  Zello is a walkie talkie app that runs over cellular data.  I you pair headphones with the Karoo and get one of the bluetooth PTT (push to talk) buttons compatible with Zello, you can use your Karoo as a means of communication to your group.  You will need to be in a cellular data area and have either a SIM card installed or the Karoo connected to your cell phone set up as a wifi hotspot. 
+* [Zello](https://zello.com):  Zello is a walkie talkie app that runs over cellular data.  If you pair headphones with the Karoo and get one of the bluetooth PTT (push to talk) buttons compatible with Zello, you can use your Karoo as a means of communication to your group.  You will need to be in a cellular data area and have either a SIM card installed or the Karoo connected to your cell phone set up as a wifi hotspot. 
 
 ### Important note on Apps listed above
 All of the apps listed above are available via the Amazon App Store.  You install the Amazon App Store by going to http://www.amazon.com/androidapp in firefox on your karoo and downloading it.  You can then install it directly from firefox's download folder.  
@@ -108,6 +108,8 @@ You can pair headphones and bluetooth speakers to the Karoo by going to the Karo
 
 ### Bluetooth Audio 
 From system update 1.5.216.3 which was made available on 30 August 2018, Hammerhead has removed the Video app. This is where you paired your bluetooth devices in the past. In order to manage, pair and use your bluetooth audio devices you will need to side load one of the many Bluetooth Audio apps available for free on many of the Android app stores. I use the “Bluetooth Audio Widget free” that is available for free on the Amazon app store. When you start this app, you can pair devices, select the bluetooth audio profile to use for them, adjust the volume boost etc... It’s a big improvement over the video app for managing bluetooth and an overall improvement.  Using this widget, I have successfully pair my Apple AirPods, my Aftershokz Trek Titanium and other bluetooth headsets, bluetooth speakers and other audio accessories without drama or difficulty.  The widget exposes the standard bluetooth control panel in Android as well as providing an adjustable audio boost capability.
+
+Note that in system revs beyond 1.17 or so, Hammerhead has re-enabled the ability to add bluetooth audio directly in the Karoo settings app.  There is a bluetooth control panel in the settings app but you can also include the bluetooth control panel discussed above - it provides a little more functionality and is helpful too. Also note that Hammerhead has enabled both the audio and the microphone android profiles so you can now use applications that require access to the microphone. For example, we have used Zello as a walkie talkie app to coordinate rides using our cellphones and an earbud.  You can now do this all with the Karoo and a headset/earbud and it works great provided you have either a sim card installed or have the Karoo connecting to a cell phone on your person that is set up as a wifi hotspot to give access to the internet.
 
 ## How to Actually load apps and restore them.
 
